@@ -1,0 +1,16 @@
+name: snake_arcade_app
+description: "dsccevr"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+
+flutter:
+  uses-material-design: true
